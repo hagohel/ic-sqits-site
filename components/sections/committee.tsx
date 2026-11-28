@@ -32,7 +32,9 @@ const tpcMembers = [
 const keynoteSpeaker = [
   { name: "Mr. Arindam Chakarborty", affiliation: "Visa Inc, USA", initial: "C" },
   { name: "Mr. Somnath Banerjee", affiliation: "Fellow British Computer Society, UK", initial: "B" },
-  { name: "Mr. Vishnu Gatla", affiliation: "F5 Inc., USA", initial: "B" },
+  { name: "Mr. Vishnu Gatla", affiliation: "F5 Inc., USA", initial: "G" },
+  { name: "Mr. Linga Reddy Alva", affiliation: "Independent Researcher, USA", initial: "A" },
+  { name: "Mr. Shiva Krishna Kodithyala", affiliation: "Technology Leader, USA", initial: "K" }
 ]
 
 
