@@ -13,16 +13,16 @@ import type { ReactNode } from "react"
 
 const onsite: [time: string, event: ReactNode][] = [
   ["8:00–8:30 AM", "Breakfast"],
-  ["8:30–9:00 AM", "Conference inauguration"],
+  ["8:30–9:00 AM", "Conference inauguration - Dr. Hardik A. Gohel, Conference General Chair"],
   [
     "9:00–10:00 AM",
     <div key="morning-keynotes">
       <p className="font-semibold">Keynote Speakers</p>
       <ol className="mt-2 list-decimal space-y-2 pl-6">
-        <li>Mr. Somnath Banerjee<br />Fellow, British Computer Society, UK</li>
-        <li>Mr. Vishnu Gatla<br />F5 Inc., USA</li>
-        <li>Shiva Krishna Kodithyala<br />Technology Leader, USA</li>
-        <li>Mr. Linga Reddy Alva<br />Independent Researcher, USA</li>
+        <li>Mr. Somnath Banerjee, Fellow, British Computer Society, UK</li>
+        <li>Mr. Vishnu Gatla, F5 Inc., USA</li>
+        <li>Shiva Krishna Kodithyala, Technology Leader, USA</li>
+        <li>Mr. Linga Reddy Alva, Independent Researcher, USA</li>
       </ol>
     </div>,
   ],
@@ -31,7 +31,7 @@ const onsite: [time: string, event: ReactNode][] = [
   ["1:00–2:00 PM", "Lunch"],
   ["2:00–2:30 PM", "Keynote by Arindam Chakraborty, Visa Inc."],
   ["2:30–4:00 PM", "Session 2 paper presentations, chaired by Kapil Rathod, Principal Associate at Capital One"],
-  ["4:00–4:30 PM", "Awards ceremony"],
+  ["4:00–4:30 PM", "Awards ceremony by Dr. Aobo Jin, Organizing Committee Chair"],
   ["4:30–5:00 PM", "Closing ceremony"],
 ]
 const sessions = [
