@@ -19,10 +19,10 @@ const onsite: [time: string, event: ReactNode][] = [
     <div key="morning-keynotes">
       <p className="font-semibold">Keynote Speakers</p>
       <ol className="mt-2 list-decimal space-y-2 pl-6">
-        <li>Mr. Somnath Banerjee, Fellow, British Computer Society, UK</li>
-        <li>Mr. Vishnu Gatla, F5 Inc., USA</li>
-        <li>Shiva Krishna Kodithyala, Technology Leader, USA</li>
-        <li>Mr. Linga Reddy Alva, Independent Researcher, USA</li>
+        <li>Mr. Somnath Banerjee, Fellow, British Computer Society, United Kingdom</li>
+        <li>Mr. Vishnu Gatla, F5 Inc., United States</li>
+        <li>Shiva Krishna Kodithyala, Technology Leader, United States</li>
+        <li>Mr. Linga Reddy Alva, Independent Researcher, United States</li>
       </ol>
     </div>,
   ],
