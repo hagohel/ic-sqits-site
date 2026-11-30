@@ -60,7 +60,7 @@ function ScheduleSection() {
             {day === 10 && (
               <div className="rounded-xl border bg-card p-4 sm:p-6">
                 <h4 className="font-semibold">In person · The Alamo Boardroom, The University of Texas at San Antonio Downtown Campus</h4>
-                <p className="text-muted-foreground">501 W Durango Blvd, San Antonio, TX 78207</p>
+                <p className="text-muted-foreground">At 501 W Durango Blvd, San Antonio, TX 78207</p>
                 <dl className="mt-3 divide-y">
                   {onsite.map(([time, event]) => (
                     <div key={time} className="grid gap-1 py-2 sm:grid-cols-[12rem_1fr] sm:gap-4">
