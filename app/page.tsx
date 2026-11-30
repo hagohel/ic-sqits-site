@@ -14,12 +14,12 @@ const onsite = [
   ["8:30–9:00 AM", "Conference inauguration"],
   ["9:00–10:00 AM", "Keynotes by Somnath Banerjee, Vishnu Gatla, Shiva Krishna Kodithyala, and Linga Reddy Alva"],
   ["10:00–10:15 AM", "Break"],
-  ["10:15 AM–1:00 PM", "Session 1 paper presentations, chaired by Erdogan Dogdu"],
+  ["10:15 AM–1:00 PM", "Session 1 paper presentations, chaired by Erdogan Dogdu from Angelo State University"],
   ["1:00–2:00 PM", "Lunch"],
-  ["2:00–2:30 PM", "Keynote by Arindam Chakraborty"],
-  ["2:30–4:00 PM", "Session 2 paper presentations, chaired by Kapil Rathod"],
-  ["4:00–4:30 PM", "Day 1 awards ceremony"],
-  ["5:00–6:00 PM", "Networking reception (venue to be announced)"],
+  ["2:00–2:30 PM", "Keynote by Arindam Chakraborty, Visa Inc."],
+  ["2:30–4:00 PM", "Session 2 paper presentations, chaired by Kapil Rathod, Principal Associate at Capital One"],
+  ["4:00–4:30 PM", "Awards ceremony"],
+  ["4:30–5:00 PM", "Closing ceremony"],
 ]
 const sessions = [
   { day: 10, number: 1, chair: "Erdogan Dogdu", papers: ["4 · Vishnu Gatla · Q-PathGuard: Runtime Verification and Downgrade-Resistant Migration of Post-Quantum Cryptography Across Distributed Service Paths", "20 · Maulik Bhatt · SecureFlow: A Multi-Stage LLM-Augmented Pipeline for Policy-Enforced Secure Code Generation in CI/CD Environments", "41 · Manjunath Venkatram · Automated Root Cause Analysis for AIOps: A Privacy-Preserving Local GPU-Accelerated Approach", "45 · Kapil Rathod · AI-Guided Security Assurance Framework for Cloud Migration of Financial Systems: Preserving Transaction Integrity and Access Controls", "80 · Vijay Sudhakar · What ‘Trustworthy’ Actually Means: A Foundational Framework of Pillars, Tensions, Layers, and Threats for Secure and Trustworthy AI", "128 · Shiva Krishna Kodithyala · AI-Driven Risk-Adaptive Security Gates for Secure Cloud-Native CI/CD Pipelines", "129 · Shiva Krishna Kodithyala · Explainable AI-Based Continuous Trust Assessment for Secure Microservice Deployments"] },
