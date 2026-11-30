@@ -46,7 +46,8 @@ function ScheduleSection() {
             <h3 id={"schedule-day-" + day} className="text-2xl font-semibold">{day === 10 ? "Thursday" : "Friday"}, December {day}</h3>
             {day === 10 && (
               <div className="rounded-xl border bg-card p-4 sm:p-6">
-                <h4 className="font-semibold">In person · UTSA Downtown Campus</h4>
+                <h4 className="font-semibold">In person · The Alamo Boardroom, UTSA Downtown Campus</h4>
+                <p className="text-muted-foreground">501 W Durango Blvd, San Antonio, TX 78207</p>
                 <dl className="mt-3 divide-y">
                   {onsite.map(([time, event]) => (
                     <div key={time} className="grid gap-1 py-2 sm:grid-cols-[12rem_1fr] sm:gap-4">
