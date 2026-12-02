@@ -30,7 +30,7 @@ const onsite: [time: string, event: ReactNode][] = [
   ["10:15 AM–1:00 PM", "Session 1 paper presentations, chaired by Erdogan Dogdu from Angelo State University"],
   ["1:00–2:00 PM", "Lunch"],
   ["2:00–2:30 PM", "Keynote by Arindam Chakraborty, Visa Inc."],
-  ["2:30–4:00 PM", "Session 2 paper presentations, chaired by Kapil Rathod, Principal Associate at Capital One"],
+  ["2:30–4:00 PM", "Session 2 paper presentations, chaired by Kapil Rathod, IEEE Senior Member"],
   ["4:00–4:30 PM", "Awards ceremony by Dr. Aobo Jin, Organizing Committee Chair"],
   ["4:30–5:00 PM", "Closing ceremony"],
 ]
